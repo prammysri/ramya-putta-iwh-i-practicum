@@ -1,0 +1,22 @@
+doctype html
+html(lang="en")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title= title
+        link(rel="stylesheet", href="/css/style.css")
+    body
+        a(href="/update-cobj") Add to this table
+        h1 Vehicles
+        table(border="1")
+            thead
+                tr
+                    th Name
+                    th Model
+                    th Trim
+            tbody
+                each item in data
+                    tr
+                        td= item.properties.name
+                        td= item.properties.model
+                        td= item.properties.trim
